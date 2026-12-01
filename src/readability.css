@@ -1,0 +1,310 @@
+:root {
+  color: #39344f;
+  background: #faf8ff;
+  --ink: #39344f;
+  --muted: #6f6a82;
+  --lav: #b9a5e8;
+  --purple: #7561ae;
+  --line: #e8e2f1;
+  --pink: #f2d7e7;
+  --blue: #dceefa;
+  --shadow: 0 12px 32px rgba(72, 61, 112, .08);
+}
+
+body,
+button {
+  color: #39344f;
+}
+
+.app-shell {
+  background: radial-gradient(ellipse at 72% 0%, rgba(231, 222, 250, .5), transparent 46%), #faf8ff;
+}
+
+.topbar {
+  border-color: #e9e5f0;
+}
+
+.brand {
+  font-size: 16px;
+}
+
+.brand small {
+  font-size: 10px;
+  color: #77718a;
+}
+
+.today-label,
+.side-note,
+.nav-item,
+.progress-mini > div:first-child,
+.sound-toggle {
+  color: #716b83;
+  font-size: 13px;
+}
+
+.nav-item {
+  height: 48px;
+}
+
+.side-note b {
+  color: #4b4564;
+}
+
+.eyebrow {
+  color: #716585;
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.hero-copy h1,
+.page-heading h1 {
+  font-size: 40px;
+}
+
+.hero-copy h1 em,
+.page-heading h1 em {
+  color: #76639e;
+}
+
+.hero-copy > p,
+.page-heading p,
+.experience-card p,
+.love-modal > p {
+  color: #6f6a82;
+  font-size: 14px;
+}
+
+.text-button,
+.button {
+  font-size: 13px;
+}
+
+.section-heading h2 {
+  font-size: 25px;
+}
+
+.date-chip,
+.counter-intro,
+.counter-note,
+.tiny-label,
+.time-unit span,
+.card-count,
+.card-link,
+.letter-date,
+.soft-note,
+.quiz-top,
+.answer-list button,
+.quiz-foot,
+.answer-score,
+.gift-info small,
+.gift-progress small,
+.page-footer {
+  font-size: 12px;
+}
+
+.time-unit strong {
+  font-size: 38px;
+}
+
+.experience-card h3,
+.letter-card h3 {
+  color: #4c4563;
+  font-size: 19px;
+}
+
+.experience-card {
+  min-height: 168px;
+}
+
+.letter-card {
+  min-height: 245px;
+}
+
+.page-heading h1 {
+  font-size: 42px;
+}
+
+.page-heading p {
+  font-size: 14px;
+}
+
+.quiz-box h2,
+.quiz-result h2 {
+  font-size: 27px;
+}
+
+.answer-list button {
+  min-height: 50px;
+}
+
+.gift-info b {
+  font-size: 16px;
+}
+
+.gift-progress > div:first-child,
+.gift-progress strong {
+  font-size: 13px;
+}
+
+.welcome-content h1 {
+  font-size: 58px;
+}
+
+.welcome-copy {
+  color: #6f6884;
+  font-size: 18px;
+}
+
+.welcome-foot {
+  color: #756e86;
+  font-size: 11px;
+}
+
+.love-modal h2 {
+  color: #4c4563;
+  font-size: 30px;
+}
+
+.love-modal > p {
+  line-height: 1.9;
+}
+
+.hero-panel {
+  background: linear-gradient(112deg, #f0eafb 0%, #edf4fb 58%, #e5f2f8 100%);
+  border-color: #e4ddef;
+}
+
+.letters-card {
+  background: #f2ecf9;
+  border-color: #e8ddf1;
+}
+
+.quiz-card {
+  background: #eaf3f8;
+  border-color: #dceaf1;
+}
+
+.gift-card {
+  background: #f9edf4;
+  border-color: #f0dfe9;
+}
+
+.nav-item.active {
+  background: #ece5f8;
+  color: #66548f;
+}
+
+.experience-icon,
+.answer-letter {
+  color: #765e9f;
+}
+
+.button-primary {
+  background: linear-gradient(110deg, #806bab, #9b87c2);
+}
+
+@media (max-width: 700px) {
+  .hero-copy h1 {
+    font-size: 32px;
+  }
+
+  .hero-copy > p {
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .counter-intro,
+  .date-chip,
+  .time-unit span,
+  .tiny-label {
+    font-size: 11px;
+  }
+
+  .time-unit strong {
+    font-size: 32px;
+  }
+
+  .experience-card {
+    min-height: 135px;
+  }
+
+  .experience-card h3 {
+    font-size: 18px;
+  }
+
+  .experience-card p {
+    font-size: 13px;
+  }
+
+  .card-count,
+  .card-link,
+  .quote-strip p,
+  .page-footer {
+    font-size: 11px;
+  }
+
+  .mobile-nav button {
+    color: #716b83;
+    font-size: 10px;
+  }
+
+  .page-heading h1 {
+    font-size: 35px;
+  }
+
+  .page-heading p,
+  .love-modal > p {
+    font-size: 13px;
+  }
+
+  .letter-card h3 {
+    font-size: 16px;
+  }
+
+  .letter-date,
+  .soft-note,
+  .quiz-top,
+  .quiz-foot,
+  .gift-info small,
+  .gift-progress small {
+    font-size: 11px;
+  }
+
+  .quiz-box h2,
+  .quiz-result h2 {
+    font-size: 23px;
+  }
+
+  .answer-list button {
+    font-size: 13px;
+  }
+
+  .welcome-content h1 {
+    font-size: 48px;
+  }
+
+  .welcome-copy {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero-copy h1 {
+    font-size: 28px;
+  }
+
+  .hero-copy > p {
+    font-size: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .date-chip {
+    font-size: 10px;
+  }
+}

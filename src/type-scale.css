@@ -1,0 +1,58 @@
+body { font-size: 16px; }
+.brand { font-size: 17px; }
+.brand small { font-size: 10px; }
+.today-label,.side-note,.nav-item,.progress-mini > div:first-child,.sound-toggle { font-size: 14px; }
+.nav-item { min-height: 50px; }
+.eyebrow { font-size: 12px; }
+.hero-copy h1 { font-size: 45px; }
+.page-heading h1 { font-size: 46px; }
+.hero-copy > p,.page-heading p { font-size: 16px; }
+.text-button,.button { font-size: 14px; }
+.section-heading h2 { font-size: 28px; }
+.date-chip,.counter-intro,.counter-note,.tiny-label,.time-unit span { font-size: 13px; }
+.time-unit strong { font-size: 42px; }
+.experience-card h3,.letter-card h3 { font-size: 21px; }
+.experience-card p { font-size: 15px; }
+.card-count,.card-link,.letter-date,.soft-note,.quiz-top,.quiz-foot,.gift-info small,.gift-progress small { font-size: 13px; }
+.quiz-box h2,.quiz-result h2 { font-size: 29px; }
+.answer-list button { font-size: 15px; }
+.gift-info b { font-size: 17px; }
+.love-modal h2 { font-size: 32px; }
+.love-modal > p { font-size: 16px; }
+.mobile-nav button { font-size: 11px; }
+.chat-message-copy p { font-size: 17px; }
+.chat-form input { font-size: 16px; }
+.chat-note { font-size: 12px; }
+.side-creature { width: 100%; align-items: center; padding: 0; border: 0; }
+.creature-small { transform-origin: center center; }
+.quiz-foot { flex-direction: column; gap: 0; }
+.love-modal > .creature-small { width: 83px; height: 79px; margin: 0 auto 8px; transform-origin: center center; overflow: visible; }
+
+@media (max-width: 700px) {
+  .hero-panel { min-height: 280px; }
+  .hero-copy h1 { font-size: 34px; }
+  .hero-copy > p { max-width: 265px; font-size: 14px; }
+  .page-heading h1 { font-size: 38px; }
+  .section-heading h2 { font-size: 24px; }
+  .date-chip,.counter-intro,.time-unit span,.tiny-label { font-size: 12px; }
+  .time-unit strong { font-size: 35px; }
+  .experience-card h3 { font-size: 20px; }
+  .experience-card p { font-size: 14px; }
+  .card-count,.card-link,.letter-date,.soft-note,.quiz-top,.quiz-foot,.gift-info small,.gift-progress small { font-size: 12px; }
+  .mobile-nav button { font-size: 11px; }
+  .quiz-box h2,.quiz-result h2 { font-size: 25px; }
+  .answer-list button { font-size: 14px; }
+  .welcome-content h1 { font-size: 50px; }
+  .welcome-copy { font-size: 17px; }
+  .chat-message-copy p { font-size: 16px; }
+  .chat-note { font-size: 11px; }
+}
+
+@media (max-width: 390px) {
+  .hero-copy h1 { font-size: 29px; }
+  .hero-copy > p { font-size: 13px; }
+  .section-heading h2 { font-size: 22px; }
+  .date-chip { font-size: 11px; }
+  .time-unit strong { font-size: 32px; }
+  .page-heading h1 { font-size: 34px; }
+}

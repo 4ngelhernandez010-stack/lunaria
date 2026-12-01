@@ -1,0 +1,148 @@
+:root {
+  color-scheme: dark;
+  color: #f3edff;
+  background: #151025;
+  --ink: #f0eaff;
+  --muted: #b8adce;
+  --lav: #b7a0f2;
+  --purple: #b59af4;
+  --line: rgba(202, 183, 247, .18);
+  --pink: #efb7dc;
+  --blue: #a7d9f3;
+  --shadow: 0 16px 40px rgba(3, 2, 13, .3);
+}
+
+body { color: #f3edff; background: #151025; }
+.night-sky { position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; background-color: #17122a; background-image: radial-gradient(ellipse at 17% 3%, rgba(87, 54, 145, .4), transparent 39%), radial-gradient(ellipse at 88% 35%, rgba(49, 50, 114, .35), transparent 42%), radial-gradient(ellipse at 46% 100%, rgba(94, 43, 111, .27), transparent 40%), radial-gradient(1px 1px at 6% 18%, rgba(255,255,255,.95) 99%, transparent), radial-gradient(1.2px 1.2px at 18% 73%, rgba(217,201,255,.93) 99%, transparent), radial-gradient(1px 1px at 31% 38%, rgba(255,255,255,.8) 99%, transparent), radial-gradient(1.6px 1.6px at 42% 83%, rgba(213,210,255,.9) 99%, transparent), radial-gradient(1px 1px at 53% 14%, rgba(255,255,255,.85) 99%, transparent), radial-gradient(1.4px 1.4px at 67% 53%, rgba(227,206,255,.95) 99%, transparent), radial-gradient(1px 1px at 79% 22%, rgba(255,255,255,.86) 99%, transparent), radial-gradient(1.3px 1.3px at 91% 77%, rgba(216,211,255,.93) 99%, transparent), radial-gradient(1px 1px at 97% 8%, rgba(255,255,255,.82) 99%, transparent); background-size: auto, auto, auto, 100% 100%; }
+.night-sky::before,.night-sky::after { content: ''; position: absolute; inset: -20%; opacity: .55; background-image: radial-gradient(1px 1px at 12% 14%, #fff 99%, transparent), radial-gradient(2px 2px at 26% 62%, #ded2ff 99%, transparent), radial-gradient(1px 1px at 38% 27%, #fff 99%, transparent), radial-gradient(1.5px 1.5px at 57% 72%, #e5d7ff 99%, transparent), radial-gradient(1px 1px at 71% 35%, #fff 99%, transparent), radial-gradient(2px 2px at 86% 88%, #d9d3ff 99%, transparent); background-size: 100% 100%; animation: stars-drift 42s linear infinite, stars-twinkle 4.5s ease-in-out infinite alternate; }
+.night-sky::after { inset: 5% -10%; opacity: .28; transform: scale(1.2); animation-duration: 68s, 6s; animation-direction: reverse, alternate; }
+.shooting-star { position: absolute; top: -12%; left: 76%; width: 150px; height: 2px; opacity: 0; transform: rotate(132deg); transform-origin: right center; border-radius: 4px; background: linear-gradient(90deg, transparent, rgba(213,197,255,.18) 42%, #fff 100%); box-shadow: 0 0 10px 2px rgba(187,157,255,.46); animation: comet-flight 12s linear infinite; }
+.star-two { top: -18%; left: 38%; width: 105px; animation-delay: 4.7s; animation-duration: 15s; }
+.star-three { top: -20%; left: 92%; width: 120px; animation-delay: 8.8s; animation-duration: 17s; }
+.sky-orbit { position: absolute; width: 63vw; height: 63vw; border: 1px solid rgba(208,189,246,.055); border-radius: 50%; }
+.sky-orbit-one { top: -48vw; left: -21vw; }
+.sky-orbit-two { right: -37vw; bottom: -53vw; width: 80vw; height: 80vw; }
+.app-shell { position: relative; z-index: 1; color: #f3edff; background: linear-gradient(180deg, rgba(24,18,43,.5), rgba(25,19,44,.7)); }
+.topbar { color: #f4edff; border-color: rgba(214,200,242,.16); background: rgba(24,18,43,.82); }
+.brand,.brand small,.today-label { color: #e4daf7; }
+.brand-icon,.avatar-button { color: #d9c9fa; background: #34264f; border-color: #4d396d; }
+.app-layout,.sidebar { border-color: rgba(215,201,242,.15); }
+.side-note,.side-note b,.progress-mini > div:first-child,.sound-toggle { color: #d0c5e2; }
+.nav-item { color: #c0b5d6; }
+.nav-item:hover,.nav-item.active { color: #f0e9ff; background: rgba(156,126,211,.2); }
+.side-creature { background: linear-gradient(140deg, rgba(106,78,148,.55), rgba(57,88,119,.52)); }
+.side-creature p,.side-creature p span,.progress-mini b { color: #e1d5f5; }
+.progress-track { background: rgba(231,219,255,.15); }
+.progress-track i { background: linear-gradient(90deg, #a989ed, #e0a9d5); }
+.hero-panel { border-color: rgba(207,186,243,.2); background: linear-gradient(112deg, rgba(56,39,84,.88), rgba(37,49,80,.87) 58%, rgba(41,66,86,.78)); box-shadow: 0 16px 40px rgba(4,2,14,.18); }
+.hero-copy h1,.section-heading h2,.page-heading h1,.experience-card h3,.letter-card h3,.quiz-box h2,.quiz-result h2,.gift-info b,.love-modal h2 { color: #f4edff; }
+.hero-copy h1 em,.page-heading h1 em { color: #d0b9ff; }
+.hero-copy > p,.page-heading p { color: #d2c8e3; }
+.eyebrow,.tiny-label { color: #c6b5e7; }
+.text-button,.card-link,.replay-link { color: #d1bdff; }
+.hero-sun { border-color: rgba(231,217,255,.38); box-shadow: 0 0 0 16px rgba(218,202,255,.08), 0 0 0 33px rgba(218,202,255,.045); }
+.hero-cloud { background: rgba(224,222,255,.19); }
+.hero-star,.star-a,.star-b { color: #efdbff; text-shadow: 0 0 12px rgba(221,190,255,.5); }
+.hero-ground { background: rgba(223,218,255,.12); }
+.hero-caption { color: #d0c5e1; }
+.section-heading .eyebrow { color: #c9b7eb; }
+.date-chip { color: #f0cce7; background: rgba(143,77,128,.25); }
+.counter-card,.letter-card,.quiz-box,.gift-tile { border-color: rgba(211,195,239,.19); background: linear-gradient(145deg, rgba(46,36,69,.88), rgba(34,39,65,.85)); box-shadow: var(--shadow); }
+.counter-intro,.time-unit span,.counter-note,.quote-strip p { color: #c7bdd9; }
+.counter-intro svg,.counter-flower,.quote-strip svg { color: #e8aed4; }
+.time-unit { border-color: rgba(213,197,238,.18); }
+.time-unit strong { color: #f1e9ff; }
+.experience-card,.letters-card { background: linear-gradient(145deg, rgba(74,51,104,.84), rgba(49,44,79,.82)); border-color: rgba(203,179,237,.22); }
+.quiz-card { background: linear-gradient(145deg, rgba(44,70,98,.83), rgba(42,48,82,.84)); border-color: rgba(176,206,234,.2); }
+.gift-card { background: linear-gradient(145deg, rgba(91,51,89,.78), rgba(56,42,77,.86)); border-color: rgba(231,185,220,.2); }
+.experience-icon { color: #e0cbff; background: rgba(246,237,255,.13); }
+.quiz-card .experience-icon { color: #c3e8ff; }
+.gift-card .experience-icon { color: #ffd5ed; }
+.card-count,.experience-card p,.letter-date,.soft-note { color: #d1c7df; }
+.card-decoration { color: rgba(223,190,255,.22); }
+.quote-strip { border-color: rgba(216,201,241,.16); color: #d0c5df; }
+.quote-strip > span { color: #d3b7f1; }
+.page-footer { color: #bbb0ce; }
+.envelope { background: linear-gradient(135deg, rgba(134,92,159,.75), rgba(66,105,133,.76)); color: #f0d8ff; }
+.envelope::before,.envelope::after { background: rgba(245,236,255,.18); }
+.envelope-flap { border-top-color: rgba(245,236,255,.27); }
+.read-badge { color: #dcf0df; background: #344d49; }
+.quiz-box,.gift-progress,.quiz-result { background: linear-gradient(145deg, rgba(46,36,69,.92), rgba(34,39,65,.9)); border-color: rgba(211,195,239,.2); }
+.quiz-top,.quiz-foot,.answer-score,.gift-progress small,.gift-info small { color: #c8bedb; }
+.quiz-track { background: rgba(236,225,255,.16); }
+.answer-list button { color: #eee7fa; background: rgba(247,242,255,.07); border-color: rgba(220,205,244,.19); }
+.answer-list button:hover { background: rgba(188,158,232,.17); border-color: #b9a0e2; }
+.answer-letter { color: #ede0ff; background: rgba(183,153,230,.2); }
+.gift-progress { color: #ecddff; }
+.gift-progress .progress-track { background: rgba(236,225,255,.16); }
+.gift-tile.locked { background: rgba(33,31,49,.72); }
+.gift-illustration,.gift-tile:nth-child(2) .gift-illustration,.gift-tile:nth-child(3) .gift-illustration { color: #ecddff; background: rgba(188,161,231,.16); }
+.gift-tile.locked .gift-illustration { color: #aaa0bb; background: rgba(231,224,244,.08); }
+.gift-status { color: #d3c0f5; }
+.gift-status > span { color: #c3bad2; background: rgba(239,231,251,.1); }
+.final-gift,.complete-banner { color: #f2e7ff; background: linear-gradient(100deg, rgba(111,72,135,.75), rgba(71,68,119,.78)); border-color: rgba(222,196,245,.24); }
+.mobile-nav { background: rgba(25,19,43,.96); border-color: rgba(215,201,242,.17); }
+.mobile-nav button { color: #c4b8d9; }
+.mobile-nav button.active { color: #e5d2ff; }
+.welcome-screen { background: radial-gradient(ellipse at 50% 30%, rgba(92,69,133,.55), transparent 38%), linear-gradient(145deg, rgba(23,17,38,.88) 0%, rgba(33,24,58,.86) 51%, rgba(23,27,50,.88) 100%); }
+.welcome-screen::before,.welcome-screen::after { border-color: rgba(231,216,255,.12); box-shadow: 0 0 0 40px rgba(222,203,255,.035), 0 0 0 100px rgba(222,203,255,.02); }
+.welcome-orbit { border-color: rgba(228,212,255,.12); }
+.welcome-stars { color: rgba(224,205,255,.82); text-shadow: 0 0 12px rgba(203,164,255,.38); }
+.welcome-mark { color: #e3d6f6; background: rgba(239,230,255,.08); border-color: rgba(246,238,255,.18); }
+.welcome-content h1 { color: #fbf7ff; }
+.welcome-content .eyebrow { color: #d7c4f2; }
+.welcome-copy { color: #d4cae3; }
+.welcome-foot { color: #c2b6d3; }
+.button-primary { color: #fff; background: linear-gradient(110deg, #7955b8, #9569bd); }
+.love-modal { border-color: rgba(230,211,252,.24); background: linear-gradient(155deg, #2c2341, #252841 70%, #293346); }
+.love-modal > p { color: #e0d7ed; }
+.love-modal .eyebrow { color: #d5c2f1; }
+.modal-close { color: #e6daef; background: rgba(244,237,255,.1); border-color: rgba(228,214,246,.2); }
+.modal-signoff { color: #edc4df; }
+.modal-signoff svg,.modal-ornament { color: #eebfe0; }
+.toast { color: #fff; background: rgba(40,31,60,.96); border: 1px solid rgba(224,203,249,.2); }
+
+.chat-scrim { background: rgba(9,7,19,.65); }
+.chat-panel { color: #f3edff; background: #1b1727; }
+.chat-header,.chat-bottom { background: #1f1a2d; border-color: rgba(224,211,245,.14); }
+.chat-new,.chat-close { color: #ede6fa; background: #2b243b; border-color: rgba(226,211,246,.18); }
+.chat-title { color: #f3edff; }
+.chat-mark { color: #f0e3ff; background: linear-gradient(145deg, #574276, #334658); border-color: rgba(229,211,255,.22); }
+.chat-mark::before,.chat-mark::after { border-color: rgba(229,211,255,.22); background: #665083; }
+.chat-log { background: #1b1727; }
+.chat-message.lumi { background: #242033; }
+.chat-message-copy p { color: #f0eaf8; }
+.chat-message.you .chat-message-copy { background: #352b48; }
+.chat-message-copy time,.chat-note { color: #beb4cc; }
+.chat-suggestions button { color: #eee7f7; background: #272136; border-color: rgba(225,210,244,.18); }
+.chat-suggestions button:hover { background: #342941; border-color: #a98bd4; }
+.chat-start h1 { color: #faf6ff; }
+.chat-start > p { color: #cec4dd; }
+.chat-form { border-color: rgba(225,211,244,.21); background: #292336; }
+.chat-form input { color: #f2ebfb; }
+.chat-form input::placeholder { color: #c0b6cf; }
+.chat-form button { background: #8463b5; }
+.chat-form button:disabled { color: #bbb1c9; background: #443a52; }
+.chat-note { background: #1f1a2d; }
+.chat-launcher { border-color: rgba(246,233,255,.22); background: linear-gradient(130deg, #7654b1, #885eb2 65%, #a663a0); }
+
+@keyframes comet-flight {
+  0%, 65% { opacity: 0; transform: translate3d(22vw, -4vh, 0) rotate(132deg); }
+  67% { opacity: .95; }
+  75% { opacity: .82; }
+  86%, 100% { opacity: 0; transform: translate3d(-112vw, 106vh, 0) rotate(132deg); }
+}
+
+@keyframes stars-twinkle { from { opacity: .25; } to { opacity: .75; } }
+@keyframes stars-drift { from { background-position: 0 0; } to { background-position: 12px 36px; } }
+
+@media (max-width: 700px) {
+  .chat-panel { background: #1b1727; }
+  .chat-header { background: #1f1a2d; }
+  .chat-bottom { background: #1f1a2d; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .night-sky::before,.night-sky::after { animation: none; opacity: .4; }
+  .shooting-star { animation: none; display: none; }
+}
